@@ -1,20 +1,10 @@
 class Solution {
 public:
     long long countVowels(string s) {
-        int n = s.size();
-        long long ans = 0;  
-        long long start = 0;
-        long long end = 0;
-
-        for(int i=0; i<n; i++){
-            if(s[i]=='a' || s[i]=='e' || s[i]=='i' || s[i]=='o' || s[i]=='u'){
-                start = i+1;
-                end = n-i;
-                ans += start*end;
-            }
-        }
-
-        return ans;
-
+        long res = 0, n = s.size();
+        for (int i = 0; i < n; ++i)
+            if (string("aeiou").find(s[i]) != string::npos)
+                res += (i + 1) * (n - i);
+        return res;
     }
 };
