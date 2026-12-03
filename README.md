@@ -161,6 +161,7 @@
 | [0268-missing-number](https://github.com/s-shan2580/dsa-practice/tree/master/0268-missing-number) |
 | [1248-count-number-of-nice-subarrays](https://github.com/s-shan2580/dsa-practice/tree/master/1248-count-number-of-nice-subarrays) |
 | [1903-largest-odd-number-in-string](https://github.com/s-shan2580/dsa-practice/tree/master/1903-largest-odd-number-in-string) |
+| [2063-vowels-of-all-substrings](https://github.com/s-shan2580/dsa-practice/tree/master/2063-vowels-of-all-substrings) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/s-shan2580/dsa-practice/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 ## Divide and Conquer
 |  |
@@ -247,6 +248,7 @@
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/s-shan2580/dsa-practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0410-split-array-largest-sum](https://github.com/s-shan2580/dsa-practice/tree/master/0410-split-array-largest-sum) |
 | [0907-sum-of-subarray-minimums](https://github.com/s-shan2580/dsa-practice/tree/master/0907-sum-of-subarray-minimums) |
+| [2063-vowels-of-all-substrings](https://github.com/s-shan2580/dsa-practice/tree/master/2063-vowels-of-all-substrings) |
 ## String
 |  |
 | ------- |
@@ -269,6 +271,7 @@
 | [1624-largest-substring-between-two-equal-characters](https://github.com/s-shan2580/dsa-practice/tree/master/1624-largest-substring-between-two-equal-characters) |
 | [1903-largest-odd-number-in-string](https://github.com/s-shan2580/dsa-practice/tree/master/1903-largest-odd-number-in-string) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/s-shan2580/dsa-practice/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
+| [2063-vowels-of-all-substrings](https://github.com/s-shan2580/dsa-practice/tree/master/2063-vowels-of-all-substrings) |
 ## Sliding Window
 |  |
 | ------- |
@@ -386,4 +389,8 @@
 | [0503-next-greater-element-ii](https://github.com/s-shan2580/dsa-practice/tree/master/0503-next-greater-element-ii) |
 | [0907-sum-of-subarray-minimums](https://github.com/s-shan2580/dsa-practice/tree/master/0907-sum-of-subarray-minimums) |
 | [2104-sum-of-subarray-ranges](https://github.com/s-shan2580/dsa-practice/tree/master/2104-sum-of-subarray-ranges) |
+## Combinatorics
+|  |
+| ------- |
+| [2063-vowels-of-all-substrings](https://github.com/s-shan2580/dsa-practice/tree/master/2063-vowels-of-all-substrings) |
 <!---LeetCode Topics End-->
