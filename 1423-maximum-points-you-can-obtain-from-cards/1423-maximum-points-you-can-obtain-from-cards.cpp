@@ -16,7 +16,7 @@ public:
             minsum = min(wsum, minsum);
         }
 
-        long long totalsum = accumulate(arr.begin(), arr.end(), 0);
+        long long totalsum = accumulate(arr.begin(), arr.end(), 0LL);
 
         return totalsum - minsum;
     }
