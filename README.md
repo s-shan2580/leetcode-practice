@@ -52,6 +52,7 @@
 | [1046-last-stone-weight](https://github.com/s-shan2580/dsa-practice/tree/master/1046-last-stone-weight) |
 | [1248-count-number-of-nice-subarrays](https://github.com/s-shan2580/dsa-practice/tree/master/1248-count-number-of-nice-subarrays) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/s-shan2580/dsa-practice/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/s-shan2580/dsa-practice/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/s-shan2580/dsa-practice/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1470-shuffle-the-array](https://github.com/s-shan2580/dsa-practice/tree/master/1470-shuffle-the-array) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/s-shan2580/dsa-practice/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
@@ -134,6 +135,7 @@
 | [1004-max-consecutive-ones-iii](https://github.com/s-shan2580/dsa-practice/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/s-shan2580/dsa-practice/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/s-shan2580/dsa-practice/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/s-shan2580/dsa-practice/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/s-shan2580/dsa-practice/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1539-kth-missing-positive-number](https://github.com/s-shan2580/dsa-practice/tree/master/1539-kth-missing-positive-number) |
 ## Sorting
@@ -149,6 +151,7 @@
 | [0268-missing-number](https://github.com/s-shan2580/dsa-practice/tree/master/0268-missing-number) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/s-shan2580/dsa-practice/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0451-sort-characters-by-frequency](https://github.com/s-shan2580/dsa-practice/tree/master/0451-sort-characters-by-frequency) |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/s-shan2580/dsa-practice/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 ## Math
 |  |
 | ------- |
@@ -182,6 +185,7 @@
 | [0451-sort-characters-by-frequency](https://github.com/s-shan2580/dsa-practice/tree/master/0451-sort-characters-by-frequency) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/s-shan2580/dsa-practice/tree/master/0703-kth-largest-element-in-a-stream) |
 | [1046-last-stone-weight](https://github.com/s-shan2580/dsa-practice/tree/master/1046-last-stone-weight) |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/s-shan2580/dsa-practice/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 ## Quickselect
 |  |
 | ------- |
@@ -325,6 +329,7 @@
 |  |
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/s-shan2580/dsa-practice/tree/master/0073-set-matrix-zeroes) |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/s-shan2580/dsa-practice/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 ## Newton's Method
 |  |
 | ------- |
