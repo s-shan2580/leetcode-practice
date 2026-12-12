@@ -30,6 +30,7 @@
 | [0217-contains-duplicate](https://github.com/s-shan2580/dsa-practice/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/s-shan2580/dsa-practice/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/s-shan2580/dsa-practice/tree/master/0283-move-zeroes) |
+| [0347-top-k-frequent-elements](https://github.com/s-shan2580/dsa-practice/tree/master/0347-top-k-frequent-elements) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/s-shan2580/dsa-practice/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0410-split-array-largest-sum](https://github.com/s-shan2580/dsa-practice/tree/master/0410-split-array-largest-sum) |
 | [0485-max-consecutive-ones](https://github.com/s-shan2580/dsa-practice/tree/master/0485-max-consecutive-ones) |
@@ -81,6 +82,7 @@
 | [0217-contains-duplicate](https://github.com/s-shan2580/dsa-practice/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/s-shan2580/dsa-practice/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/s-shan2580/dsa-practice/tree/master/0268-missing-number) |
+| [0347-top-k-frequent-elements](https://github.com/s-shan2580/dsa-practice/tree/master/0347-top-k-frequent-elements) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/s-shan2580/dsa-practice/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0424-longest-repeating-character-replacement](https://github.com/s-shan2580/dsa-practice/tree/master/0424-longest-repeating-character-replacement) |
 | [0451-sort-characters-by-frequency](https://github.com/s-shan2580/dsa-practice/tree/master/0451-sort-characters-by-frequency) |
@@ -150,6 +152,7 @@
 | [0217-contains-duplicate](https://github.com/s-shan2580/dsa-practice/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/s-shan2580/dsa-practice/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/s-shan2580/dsa-practice/tree/master/0268-missing-number) |
+| [0347-top-k-frequent-elements](https://github.com/s-shan2580/dsa-practice/tree/master/0347-top-k-frequent-elements) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/s-shan2580/dsa-practice/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0451-sort-characters-by-frequency](https://github.com/s-shan2580/dsa-practice/tree/master/0451-sort-characters-by-frequency) |
 | [0506-relative-ranks](https://github.com/s-shan2580/dsa-practice/tree/master/0506-relative-ranks) |
@@ -180,10 +183,12 @@
 | [0148-sort-list](https://github.com/s-shan2580/dsa-practice/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/s-shan2580/dsa-practice/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/s-shan2580/dsa-practice/tree/master/0215-kth-largest-element-in-an-array) |
+| [0347-top-k-frequent-elements](https://github.com/s-shan2580/dsa-practice/tree/master/0347-top-k-frequent-elements) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/s-shan2580/dsa-practice/tree/master/0215-kth-largest-element-in-an-array) |
+| [0347-top-k-frequent-elements](https://github.com/s-shan2580/dsa-practice/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/s-shan2580/dsa-practice/tree/master/0451-sort-characters-by-frequency) |
 | [0506-relative-ranks](https://github.com/s-shan2580/dsa-practice/tree/master/0506-relative-ranks) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/s-shan2580/dsa-practice/tree/master/0703-kth-largest-element-in-a-stream) |
@@ -193,6 +198,7 @@
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/s-shan2580/dsa-practice/tree/master/0215-kth-largest-element-in-an-array) |
+| [0347-top-k-frequent-elements](https://github.com/s-shan2580/dsa-practice/tree/master/0347-top-k-frequent-elements) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -224,6 +230,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/s-shan2580/dsa-practice/tree/master/0169-majority-element) |
+| [0347-top-k-frequent-elements](https://github.com/s-shan2580/dsa-practice/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/s-shan2580/dsa-practice/tree/master/0451-sort-characters-by-frequency) |
 | [0992-subarrays-with-k-different-integers](https://github.com/s-shan2580/dsa-practice/tree/master/0992-subarrays-with-k-different-integers) |
 ## Linked List
@@ -379,6 +386,7 @@
 ## Bucket Sort
 |  |
 | ------- |
+| [0347-top-k-frequent-elements](https://github.com/s-shan2580/dsa-practice/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/s-shan2580/dsa-practice/tree/master/0451-sort-characters-by-frequency) |
 ## Z Algorithm
 |  |
