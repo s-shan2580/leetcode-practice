@@ -35,6 +35,7 @@
 | [0485-max-consecutive-ones](https://github.com/s-shan2580/dsa-practice/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/s-shan2580/dsa-practice/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/s-shan2580/dsa-practice/tree/master/0503-next-greater-element-ii) |
+| [0506-relative-ranks](https://github.com/s-shan2580/dsa-practice/tree/master/0506-relative-ranks) |
 | [0540-single-element-in-a-sorted-array](https://github.com/s-shan2580/dsa-practice/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/s-shan2580/dsa-practice/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/s-shan2580/dsa-practice/tree/master/0643-maximum-average-subarray-i) |
@@ -151,6 +152,7 @@
 | [0268-missing-number](https://github.com/s-shan2580/dsa-practice/tree/master/0268-missing-number) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/s-shan2580/dsa-practice/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0451-sort-characters-by-frequency](https://github.com/s-shan2580/dsa-practice/tree/master/0451-sort-characters-by-frequency) |
+| [0506-relative-ranks](https://github.com/s-shan2580/dsa-practice/tree/master/0506-relative-ranks) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/s-shan2580/dsa-practice/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 ## Math
 |  |
@@ -183,6 +185,7 @@
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/s-shan2580/dsa-practice/tree/master/0215-kth-largest-element-in-an-array) |
 | [0451-sort-characters-by-frequency](https://github.com/s-shan2580/dsa-practice/tree/master/0451-sort-characters-by-frequency) |
+| [0506-relative-ranks](https://github.com/s-shan2580/dsa-practice/tree/master/0506-relative-ranks) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/s-shan2580/dsa-practice/tree/master/0703-kth-largest-element-in-a-stream) |
 | [1046-last-stone-weight](https://github.com/s-shan2580/dsa-practice/tree/master/1046-last-stone-weight) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/s-shan2580/dsa-practice/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
