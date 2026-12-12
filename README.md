@@ -48,6 +48,7 @@
 | [0904-fruit-into-baskets](https://github.com/s-shan2580/dsa-practice/tree/master/0904-fruit-into-baskets) |
 | [0907-sum-of-subarray-minimums](https://github.com/s-shan2580/dsa-practice/tree/master/0907-sum-of-subarray-minimums) |
 | [0930-binary-subarrays-with-sum](https://github.com/s-shan2580/dsa-practice/tree/master/0930-binary-subarrays-with-sum) |
+| [0973-k-closest-points-to-origin](https://github.com/s-shan2580/dsa-practice/tree/master/0973-k-closest-points-to-origin) |
 | [0992-subarrays-with-k-different-integers](https://github.com/s-shan2580/dsa-practice/tree/master/0992-subarrays-with-k-different-integers) |
 | [1004-max-consecutive-ones-iii](https://github.com/s-shan2580/dsa-practice/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/s-shan2580/dsa-practice/tree/master/1011-capacity-to-ship-packages-within-d-days) |
@@ -156,6 +157,7 @@
 | [0350-intersection-of-two-arrays-ii](https://github.com/s-shan2580/dsa-practice/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0451-sort-characters-by-frequency](https://github.com/s-shan2580/dsa-practice/tree/master/0451-sort-characters-by-frequency) |
 | [0506-relative-ranks](https://github.com/s-shan2580/dsa-practice/tree/master/0506-relative-ranks) |
+| [0973-k-closest-points-to-origin](https://github.com/s-shan2580/dsa-practice/tree/master/0973-k-closest-points-to-origin) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/s-shan2580/dsa-practice/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 ## Math
 |  |
@@ -172,6 +174,7 @@
 | [0258-add-digits](https://github.com/s-shan2580/dsa-practice/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/s-shan2580/dsa-practice/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/s-shan2580/dsa-practice/tree/master/0268-missing-number) |
+| [0973-k-closest-points-to-origin](https://github.com/s-shan2580/dsa-practice/tree/master/0973-k-closest-points-to-origin) |
 | [1248-count-number-of-nice-subarrays](https://github.com/s-shan2580/dsa-practice/tree/master/1248-count-number-of-nice-subarrays) |
 | [1903-largest-odd-number-in-string](https://github.com/s-shan2580/dsa-practice/tree/master/1903-largest-odd-number-in-string) |
 | [2063-vowels-of-all-substrings](https://github.com/s-shan2580/dsa-practice/tree/master/2063-vowels-of-all-substrings) |
@@ -184,6 +187,7 @@
 | [0169-majority-element](https://github.com/s-shan2580/dsa-practice/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/s-shan2580/dsa-practice/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/s-shan2580/dsa-practice/tree/master/0347-top-k-frequent-elements) |
+| [0973-k-closest-points-to-origin](https://github.com/s-shan2580/dsa-practice/tree/master/0973-k-closest-points-to-origin) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -192,6 +196,7 @@
 | [0451-sort-characters-by-frequency](https://github.com/s-shan2580/dsa-practice/tree/master/0451-sort-characters-by-frequency) |
 | [0506-relative-ranks](https://github.com/s-shan2580/dsa-practice/tree/master/0506-relative-ranks) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/s-shan2580/dsa-practice/tree/master/0703-kth-largest-element-in-a-stream) |
+| [0973-k-closest-points-to-origin](https://github.com/s-shan2580/dsa-practice/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/s-shan2580/dsa-practice/tree/master/1046-last-stone-weight) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/s-shan2580/dsa-practice/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 ## Quickselect
@@ -199,6 +204,7 @@
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/s-shan2580/dsa-practice/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/s-shan2580/dsa-practice/tree/master/0347-top-k-frequent-elements) |
+| [0973-k-closest-points-to-origin](https://github.com/s-shan2580/dsa-practice/tree/master/0973-k-closest-points-to-origin) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -439,4 +445,12 @@
 |  |
 | ------- |
 | [0703-kth-largest-element-in-a-stream](https://github.com/s-shan2580/dsa-practice/tree/master/0703-kth-largest-element-in-a-stream) |
+## Geometry
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/s-shan2580/dsa-practice/tree/master/0973-k-closest-points-to-origin) |
+## K-D Tree
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/s-shan2580/dsa-practice/tree/master/0973-k-closest-points-to-origin) |
 <!---LeetCode Topics End-->
