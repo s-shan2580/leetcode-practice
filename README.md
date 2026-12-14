@@ -56,6 +56,7 @@
 | [1046-last-stone-weight](https://github.com/s-shan2580/dsa-practice/tree/master/1046-last-stone-weight) |
 | [1248-count-number-of-nice-subarrays](https://github.com/s-shan2580/dsa-practice/tree/master/1248-count-number-of-nice-subarrays) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/s-shan2580/dsa-practice/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
+| [1331-rank-transform-of-an-array](https://github.com/s-shan2580/dsa-practice/tree/master/1331-rank-transform-of-an-array) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/s-shan2580/dsa-practice/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/s-shan2580/dsa-practice/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1470-shuffle-the-array](https://github.com/s-shan2580/dsa-practice/tree/master/1470-shuffle-the-array) |
@@ -96,6 +97,7 @@
 | [0930-binary-subarrays-with-sum](https://github.com/s-shan2580/dsa-practice/tree/master/0930-binary-subarrays-with-sum) |
 | [0992-subarrays-with-k-different-integers](https://github.com/s-shan2580/dsa-practice/tree/master/0992-subarrays-with-k-different-integers) |
 | [1248-count-number-of-nice-subarrays](https://github.com/s-shan2580/dsa-practice/tree/master/1248-count-number-of-nice-subarrays) |
+| [1331-rank-transform-of-an-array](https://github.com/s-shan2580/dsa-practice/tree/master/1331-rank-transform-of-an-array) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/s-shan2580/dsa-practice/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1624-largest-substring-between-two-equal-characters](https://github.com/s-shan2580/dsa-practice/tree/master/1624-largest-substring-between-two-equal-characters) |
 ## Two Pointers
@@ -161,6 +163,7 @@
 | [0506-relative-ranks](https://github.com/s-shan2580/dsa-practice/tree/master/0506-relative-ranks) |
 | [0692-top-k-frequent-words](https://github.com/s-shan2580/dsa-practice/tree/master/0692-top-k-frequent-words) |
 | [0973-k-closest-points-to-origin](https://github.com/s-shan2580/dsa-practice/tree/master/0973-k-closest-points-to-origin) |
+| [1331-rank-transform-of-an-array](https://github.com/s-shan2580/dsa-practice/tree/master/1331-rank-transform-of-an-array) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/s-shan2580/dsa-practice/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 ## Math
 |  |
