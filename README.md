@@ -45,6 +45,7 @@
 | [0704-binary-search](https://github.com/s-shan2580/dsa-practice/tree/master/0704-binary-search) |
 | [0705-design-hashset](https://github.com/s-shan2580/dsa-practice/tree/master/0705-design-hashset) |
 | [0735-asteroid-collision](https://github.com/s-shan2580/dsa-practice/tree/master/0735-asteroid-collision) |
+| [0846-hand-of-straights](https://github.com/s-shan2580/dsa-practice/tree/master/0846-hand-of-straights) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/s-shan2580/dsa-practice/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/s-shan2580/dsa-practice/tree/master/0875-koko-eating-bananas) |
 | [0904-fruit-into-baskets](https://github.com/s-shan2580/dsa-practice/tree/master/0904-fruit-into-baskets) |
@@ -95,6 +96,7 @@
 | [0621-task-scheduler](https://github.com/s-shan2580/dsa-practice/tree/master/0621-task-scheduler) |
 | [0692-top-k-frequent-words](https://github.com/s-shan2580/dsa-practice/tree/master/0692-top-k-frequent-words) |
 | [0705-design-hashset](https://github.com/s-shan2580/dsa-practice/tree/master/0705-design-hashset) |
+| [0846-hand-of-straights](https://github.com/s-shan2580/dsa-practice/tree/master/0846-hand-of-straights) |
 | [0904-fruit-into-baskets](https://github.com/s-shan2580/dsa-practice/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/s-shan2580/dsa-practice/tree/master/0930-binary-subarrays-with-sum) |
 | [0992-subarrays-with-k-different-integers](https://github.com/s-shan2580/dsa-practice/tree/master/0992-subarrays-with-k-different-integers) |
@@ -165,6 +167,7 @@
 | [0506-relative-ranks](https://github.com/s-shan2580/dsa-practice/tree/master/0506-relative-ranks) |
 | [0621-task-scheduler](https://github.com/s-shan2580/dsa-practice/tree/master/0621-task-scheduler) |
 | [0692-top-k-frequent-words](https://github.com/s-shan2580/dsa-practice/tree/master/0692-top-k-frequent-words) |
+| [0846-hand-of-straights](https://github.com/s-shan2580/dsa-practice/tree/master/0846-hand-of-straights) |
 | [0973-k-closest-points-to-origin](https://github.com/s-shan2580/dsa-practice/tree/master/0973-k-closest-points-to-origin) |
 | [1331-rank-transform-of-an-array](https://github.com/s-shan2580/dsa-practice/tree/master/1331-rank-transform-of-an-array) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/s-shan2580/dsa-practice/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
@@ -399,6 +402,7 @@
 | [0402-remove-k-digits](https://github.com/s-shan2580/dsa-practice/tree/master/0402-remove-k-digits) |
 | [0410-split-array-largest-sum](https://github.com/s-shan2580/dsa-practice/tree/master/0410-split-array-largest-sum) |
 | [0621-task-scheduler](https://github.com/s-shan2580/dsa-practice/tree/master/0621-task-scheduler) |
+| [0846-hand-of-straights](https://github.com/s-shan2580/dsa-practice/tree/master/0846-hand-of-straights) |
 | [1903-largest-odd-number-in-string](https://github.com/s-shan2580/dsa-practice/tree/master/1903-largest-odd-number-in-string) |
 ## Trie
 |  |
