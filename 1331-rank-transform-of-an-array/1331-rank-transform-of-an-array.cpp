@@ -9,7 +9,7 @@ public:
         int rank = 1;
         mp[cp[0]] = rank;
         for(int i=1; i<cp.size(); i++){
-            if(mp.find(cp[i]) == mp.end()){
+            if(cp[i] != cp[i-1]){
                 mp[cp[i]] = rank+1;
                 rank++;
             }
