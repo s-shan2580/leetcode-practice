@@ -48,6 +48,7 @@
 | [0735-asteroid-collision](https://github.com/s-shan2580/dsa-practice/tree/master/0735-asteroid-collision) |
 | [0846-hand-of-straights](https://github.com/s-shan2580/dsa-practice/tree/master/0846-hand-of-straights) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/s-shan2580/dsa-practice/tree/master/0852-peak-index-in-a-mountain-array) |
+| [0860-lemonade-change](https://github.com/s-shan2580/dsa-practice/tree/master/0860-lemonade-change) |
 | [0875-koko-eating-bananas](https://github.com/s-shan2580/dsa-practice/tree/master/0875-koko-eating-bananas) |
 | [0881-boats-to-save-people](https://github.com/s-shan2580/dsa-practice/tree/master/0881-boats-to-save-people) |
 | [0904-fruit-into-baskets](https://github.com/s-shan2580/dsa-practice/tree/master/0904-fruit-into-baskets) |
@@ -414,6 +415,7 @@
 | [0455-assign-cookies](https://github.com/s-shan2580/dsa-practice/tree/master/0455-assign-cookies) |
 | [0621-task-scheduler](https://github.com/s-shan2580/dsa-practice/tree/master/0621-task-scheduler) |
 | [0846-hand-of-straights](https://github.com/s-shan2580/dsa-practice/tree/master/0846-hand-of-straights) |
+| [0860-lemonade-change](https://github.com/s-shan2580/dsa-practice/tree/master/0860-lemonade-change) |
 | [0881-boats-to-save-people](https://github.com/s-shan2580/dsa-practice/tree/master/0881-boats-to-save-people) |
 | [1903-largest-odd-number-in-string](https://github.com/s-shan2580/dsa-practice/tree/master/1903-largest-odd-number-in-string) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/s-shan2580/dsa-practice/tree/master/2410-maximum-matching-of-players-with-trainers) |
