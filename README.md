@@ -49,6 +49,7 @@
 | [0846-hand-of-straights](https://github.com/s-shan2580/dsa-practice/tree/master/0846-hand-of-straights) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/s-shan2580/dsa-practice/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/s-shan2580/dsa-practice/tree/master/0875-koko-eating-bananas) |
+| [0881-boats-to-save-people](https://github.com/s-shan2580/dsa-practice/tree/master/0881-boats-to-save-people) |
 | [0904-fruit-into-baskets](https://github.com/s-shan2580/dsa-practice/tree/master/0904-fruit-into-baskets) |
 | [0907-sum-of-subarray-minimums](https://github.com/s-shan2580/dsa-practice/tree/master/0907-sum-of-subarray-minimums) |
 | [0930-binary-subarrays-with-sum](https://github.com/s-shan2580/dsa-practice/tree/master/0930-binary-subarrays-with-sum) |
@@ -128,6 +129,7 @@
 | [0350-intersection-of-two-arrays-ii](https://github.com/s-shan2580/dsa-practice/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0455-assign-cookies](https://github.com/s-shan2580/dsa-practice/tree/master/0455-assign-cookies) |
 | [0876-middle-of-the-linked-list](https://github.com/s-shan2580/dsa-practice/tree/master/0876-middle-of-the-linked-list) |
+| [0881-boats-to-save-people](https://github.com/s-shan2580/dsa-practice/tree/master/0881-boats-to-save-people) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/s-shan2580/dsa-practice/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/s-shan2580/dsa-practice/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/s-shan2580/dsa-practice/tree/master/2410-maximum-matching-of-players-with-trainers) |
@@ -173,6 +175,7 @@
 | [0621-task-scheduler](https://github.com/s-shan2580/dsa-practice/tree/master/0621-task-scheduler) |
 | [0692-top-k-frequent-words](https://github.com/s-shan2580/dsa-practice/tree/master/0692-top-k-frequent-words) |
 | [0846-hand-of-straights](https://github.com/s-shan2580/dsa-practice/tree/master/0846-hand-of-straights) |
+| [0881-boats-to-save-people](https://github.com/s-shan2580/dsa-practice/tree/master/0881-boats-to-save-people) |
 | [0973-k-closest-points-to-origin](https://github.com/s-shan2580/dsa-practice/tree/master/0973-k-closest-points-to-origin) |
 | [1331-rank-transform-of-an-array](https://github.com/s-shan2580/dsa-practice/tree/master/1331-rank-transform-of-an-array) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/s-shan2580/dsa-practice/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
@@ -411,6 +414,7 @@
 | [0455-assign-cookies](https://github.com/s-shan2580/dsa-practice/tree/master/0455-assign-cookies) |
 | [0621-task-scheduler](https://github.com/s-shan2580/dsa-practice/tree/master/0621-task-scheduler) |
 | [0846-hand-of-straights](https://github.com/s-shan2580/dsa-practice/tree/master/0846-hand-of-straights) |
+| [0881-boats-to-save-people](https://github.com/s-shan2580/dsa-practice/tree/master/0881-boats-to-save-people) |
 | [1903-largest-odd-number-in-string](https://github.com/s-shan2580/dsa-practice/tree/master/1903-largest-odd-number-in-string) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/s-shan2580/dsa-practice/tree/master/2410-maximum-matching-of-players-with-trainers) |
 ## Trie
@@ -493,4 +497,8 @@
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/s-shan2580/dsa-practice/tree/master/0023-merge-k-sorted-lists) |
+## Timsort
+|  |
+| ------- |
+| [0881-boats-to-save-people](https://github.com/s-shan2580/dsa-practice/tree/master/0881-boats-to-save-people) |
 <!---LeetCode Topics End-->
