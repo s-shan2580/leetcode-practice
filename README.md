@@ -70,6 +70,7 @@
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/s-shan2580/dsa-practice/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2104-sum-of-subarray-ranges](https://github.com/s-shan2580/dsa-practice/tree/master/2104-sum-of-subarray-ranges) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/s-shan2580/dsa-practice/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2410-maximum-matching-of-players-with-trainers](https://github.com/s-shan2580/dsa-practice/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/s-shan2580/dsa-practice/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 ## Hash Table
 |  |
@@ -129,6 +130,7 @@
 | [0876-middle-of-the-linked-list](https://github.com/s-shan2580/dsa-practice/tree/master/0876-middle-of-the-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/s-shan2580/dsa-practice/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/s-shan2580/dsa-practice/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2410-maximum-matching-of-players-with-trainers](https://github.com/s-shan2580/dsa-practice/tree/master/2410-maximum-matching-of-players-with-trainers) |
 ## Binary Search
 |  |
 | ------- |
@@ -174,6 +176,7 @@
 | [0973-k-closest-points-to-origin](https://github.com/s-shan2580/dsa-practice/tree/master/0973-k-closest-points-to-origin) |
 | [1331-rank-transform-of-an-array](https://github.com/s-shan2580/dsa-practice/tree/master/1331-rank-transform-of-an-array) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/s-shan2580/dsa-practice/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
+| [2410-maximum-matching-of-players-with-trainers](https://github.com/s-shan2580/dsa-practice/tree/master/2410-maximum-matching-of-players-with-trainers) |
 ## Math
 |  |
 | ------- |
@@ -409,6 +412,7 @@
 | [0621-task-scheduler](https://github.com/s-shan2580/dsa-practice/tree/master/0621-task-scheduler) |
 | [0846-hand-of-straights](https://github.com/s-shan2580/dsa-practice/tree/master/0846-hand-of-straights) |
 | [1903-largest-odd-number-in-string](https://github.com/s-shan2580/dsa-practice/tree/master/1903-largest-odd-number-in-string) |
+| [2410-maximum-matching-of-players-with-trainers](https://github.com/s-shan2580/dsa-practice/tree/master/2410-maximum-matching-of-players-with-trainers) |
 ## Trie
 |  |
 | ------- |
