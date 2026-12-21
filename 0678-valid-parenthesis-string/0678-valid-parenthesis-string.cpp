@@ -1,34 +1,29 @@
 class Solution {
 public:
     bool checkValidString(string s) {
-        stack<int> openIdx;
-        stack<int> starIdx;
+        int minr = 0, maxr = 0;
 
-        for (int i = 0; i < (int)s.size(); i++) {
-            if (s[i] == '(') {
-                openIdx.push(i);
-            } else if (s[i] == '*') {
-                starIdx.push(i);
-            } else { // ')'
-                if (!openIdx.empty()) {
-                    openIdx.pop();
-                } else if (!starIdx.empty()) {
-                    starIdx.pop();
-                } else {
-                    return false;
-                }
+        for (char c : s) {
+            if (c == '(') {
+                minr++;
+                maxr++;
+            } else if (c == ')') {
+                minr--;
+                maxr--;
+            } else { // '*' forks: ')', '', '('
+                minr--;
+                maxr++;
             }
-        }
 
-        // Pair leftover '(' with '*' that appear to their right
-        while (!openIdx.empty() && !starIdx.empty()) {
-            if (openIdx.top() > starIdx.top()) {
+            // no valid path remains
+            if (maxr < 0)
                 return false;
-            }
-            openIdx.pop();
-            starIdx.pop();
+
+            // clip negative-balance paths
+            minr = max(minr, 0);
         }
 
-        return openIdx.empty();
+        // ∃ path ends with balance 0
+        return minr == 0;
     }
 };
